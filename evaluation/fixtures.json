@@ -1,0 +1,45 @@
+{
+ "notice":"全部为人工构造的合成题录、相关性标签与搜索返回顺序，不是真实论文或来源。排序为压力测试场景设计，不代表数据源真实行为。",
+ "cases":[
+ {"task":"T01","rows":[
+ ["A","Wireless federated learning client selection and bandwidth allocation","We jointly select clients and allocate fixed uplink bandwidth to reduce round latency.",2025,2],
+ ["B","Scheduling wireless federated learning participants","Joint channel-aware participation and uplink resource allocation reduce communication delay under a fixed spectrum budget.",2024,2],
+ ["C","Fair wireless federated learning","We evaluate long-term participation fairness with no bandwidth allocation.",2025,1],
+ ["D","Wireless federated learning overview","This overview catalogs FL applications without an optimization algorithm.",2025,1],
+ ["E","Bandwidth allocation for video streaming","Adaptive video bitrate scheduling for centralized streaming servers.",2024,0],
+ ["F","Federated learning in hospitals","We study diagnostic accuracy with wired hospital networks.",2025,0],
+ ["G","Wireless client selection for federated learning",null,2025,null],
+ ["H","Latency minimization through joint radio scheduling","In a federated learning system we select clients and allocate uplink bandwidth to minimize latency.",2026,2]],
+ "rankings":[["D","G","A","F","C","B","E","H"],["H","B","A","E","G","C","D","F"],["C","A","B","H","G","D","F","E"]]},
+ {"task":"T02","rows":[
+ ["A","Fair client selection for federated learning on non-IID data","We compare participation fairness and test accuracy across heterogeneous data.",2024,2],
+ ["B","Participation imbalance in federated learning","Non-IID experiments evaluate long-term fairness and global accuracy through client selection.",2025,2],
+ ["C","A survey of fair federated learning","A literature review of fairness techniques.",2025,0],
+ ["D","Non-IID federated learning with regularization","We study global accuracy but not selection fairness.",2025,1],
+ ["E","Fair selection of network tenants","Data center resource scheduling without FL.",2025,0],
+ ["F","Fair FL client selection under data heterogeneity","Original research contrasts methods described in a prior survey and evaluates selection fairness and accuracy.",2025,2],
+ ["G","Federated learning client selection",null,2024,null],
+ ["H","Fair federated learning on non-IID data","We select clients to balance participation and accuracy.",2022,0]],
+ "rankings":[["C","H","A","G","D","E","B","F"],["B","F","A","D","C","G","E","H"],["F","B","A","G","C","D","H","E"]]},
+ {"task":"T03","rows":[
+ ["A","Machine learning for RAN scheduling","A deployed radio access network scheduler benchmarks inference latency.",2025,2],
+ ["B","O-RAN intelligent resource management","We train a policy for dynamic radio resource allocation and measure inference overhead in a testbed.",2025,2],
+ ["C","AI-RAN architecture","We describe architecture and interfaces without a resource scheduler.",2024,1],
+ ["D","Learning-based cloud resource scheduling","We schedule CPU resources in a data center.",2025,0],
+ ["E","Static resource allocation in RAN","An optimization algorithm allocates spectrum without ML.",2024,1],
+ ["F","AI-RAN intelligent scheduling",null,2026,null],
+ ["G","Neural scheduling at the radio edge","A real-time radio scheduler measures deployed model latency on edge hardware.",2025,2],
+ ["H","Wireless inference chips","We benchmark image recognition accelerators not RAN scheduling.",2024,0]],
+ "rankings":[["C","A","F","D","E","B","H","G"],["G","B","A","H","E","C","F","D"],["B","G","A","E","C","F","D","H"]]},
+ {"task":"T04","rows":[
+ ["A","Bandwidth-limited image semantic communication","End-to-end learned image transmission measures perceptual similarity across compression ratios.",2025,2],
+ ["B","Perceptual joint source-channel coding for images","A neural channel encoder transmits images under bandwidth limits and reports LPIPS and channel uses.",2024,2],
+ ["C","Semantic text communication","We transmit text embeddings over a wireless channel.",2025,0],
+ ["D","Learned image compression","We measure reconstruction quality but do not model a communication channel.",2024,1],
+ ["E","Semantic communications overview","We present a general overview without image transmission experiments.",2025,1],
+ ["F","Low-bandwidth semantic image transmission",null,2025,null],
+ ["G","End-to-end image transmission under channel constraints","A task-aware encoder evaluates image quality and bandwidth usage.",2025,2],
+ ["H","Video bitrate scheduling","We optimize network throughput for streaming videos.",2026,0]],
+ "rankings":[["E","A","F","C","D","B","H","G"],["B","G","A","D","F","E","C","H"],["G","B","A","D","E","F","C","H"]]}
+ ]
+}

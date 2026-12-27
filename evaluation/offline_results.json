@@ -1,0 +1,282 @@
+{
+  "mode": "synthetic offline; zero live API calls",
+  "k": 5,
+  "tasks": [
+    {
+      "task": "T01",
+      "single": [
+        "D",
+        "G",
+        "A",
+        "F",
+        "C",
+        "B",
+        "E",
+        "H"
+      ],
+      "multi_rrf": [
+        "A",
+        "B",
+        "C",
+        "G",
+        "H",
+        "D",
+        "E",
+        "F"
+      ],
+      "grades": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 1,
+        "E": 0,
+        "F": 0,
+        "G": null,
+        "H": 2
+      },
+      "single_metrics": {
+        "P@5": 0.6,
+        "nDCG@5": 0.4003779800820151,
+        "pool_recall@5": 0.6,
+        "unknown@5": 1,
+        "returned@5": 5
+      },
+      "multi_metrics": {
+        "P@5": 0.8,
+        "nDCG@5": 0.9088846169386638,
+        "pool_recall@5": 0.8,
+        "unknown@5": 1,
+        "returned@5": 5
+      },
+      "relevant_filtered_by_multi": []
+    },
+    {
+      "task": "T02",
+      "single": [
+        "A",
+        "G",
+        "D",
+        "E",
+        "B",
+        "F"
+      ],
+      "multi_rrf": [
+        "A",
+        "B",
+        "F",
+        "G",
+        "D",
+        "E"
+      ],
+      "grades": {
+        "A": 2,
+        "B": 2,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 2,
+        "G": null,
+        "H": 0
+      },
+      "single_metrics": {
+        "P@5": 0.6,
+        "nDCG@5": 0.6830192376535719,
+        "pool_recall@5": 0.75,
+        "unknown@5": 1,
+        "returned@5": 5
+      },
+      "multi_metrics": {
+        "P@5": 0.8,
+        "nDCG@5": 0.9935774939007994,
+        "pool_recall@5": 1.0,
+        "unknown@5": 1,
+        "returned@5": 5
+      },
+      "relevant_filtered_by_multi": []
+    },
+    {
+      "task": "T03",
+      "single": [
+        "C",
+        "A",
+        "F",
+        "D",
+        "E",
+        "B",
+        "H",
+        "G"
+      ],
+      "multi_rrf": [
+        "A",
+        "B",
+        "G",
+        "C",
+        "E",
+        "F",
+        "H",
+        "D"
+      ],
+      "grades": {
+        "A": 2,
+        "B": 2,
+        "C": 1,
+        "D": 0,
+        "E": 1,
+        "F": null,
+        "G": 2,
+        "H": 0
+      },
+      "single_metrics": {
+        "P@5": 0.6,
+        "nDCG@5": 0.45485397221040474,
+        "pool_recall@5": 0.6,
+        "unknown@5": 1,
+        "returned@5": 5
+      },
+      "multi_metrics": {
+        "P@5": 1.0,
+        "nDCG@5": 1.0,
+        "pool_recall@5": 1.0,
+        "unknown@5": 0,
+        "returned@5": 5
+      },
+      "relevant_filtered_by_multi": []
+    },
+    {
+      "task": "T04",
+      "single": [
+        "E",
+        "A",
+        "F",
+        "C",
+        "D",
+        "B",
+        "H",
+        "G"
+      ],
+      "multi_rrf": [
+        "A",
+        "B",
+        "G",
+        "E",
+        "D",
+        "F",
+        "C",
+        "H"
+      ],
+      "grades": {
+        "A": 2,
+        "B": 2,
+        "C": 0,
+        "D": 1,
+        "E": 1,
+        "F": null,
+        "G": 2,
+        "H": 0
+      },
+      "single_metrics": {
+        "P@5": 0.6,
+        "nDCG@5": 0.45485397221040474,
+        "pool_recall@5": 0.6,
+        "unknown@5": 1,
+        "returned@5": 5
+      },
+      "multi_metrics": {
+        "P@5": 1.0,
+        "nDCG@5": 1.0,
+        "pool_recall@5": 1.0,
+        "unknown@5": 0,
+        "returned@5": 5
+      },
+      "relevant_filtered_by_multi": []
+    }
+  ],
+  "macro_single": {
+    "P@5": 0.6,
+    "nDCG@5": 0.4983,
+    "pool_recall@5": 0.6375,
+    "unknown@5": 1,
+    "returned@5": 5
+  },
+  "macro_multi_rrf": {
+    "P@5": 0.9,
+    "nDCG@5": 0.9756,
+    "pool_recall@5": 0.95,
+    "unknown@5": 0.5,
+    "returned@5": 5
+  },
+  "guard_cases": [
+    {
+      "id": "G01",
+      "description": "valid exact quote",
+      "accepted": true,
+      "label": "high",
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": "AI 初步判断：高度相关；引用已通过逐字校验。 相关性仍需人工核对。"
+    },
+    {
+      "id": "G02",
+      "description": "fabricated quote",
+      "accepted": false,
+      "label": null,
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": ""
+    },
+    {
+      "id": "G03",
+      "description": "unknown paper ID",
+      "accepted": false,
+      "label": null,
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": ""
+    },
+    {
+      "id": "G04",
+      "description": "scope mismatch",
+      "accepted": false,
+      "label": null,
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": ""
+    },
+    {
+      "id": "G05",
+      "description": "title-only high downgraded",
+      "accepted": true,
+      "label": "insufficient",
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": "AI 初步判断：证据不足；引用已通过逐字校验。 相关性仍需人工核对。"
+    },
+    {
+      "id": "G06",
+      "description": "invalid label",
+      "accepted": false,
+      "label": null,
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": ""
+    },
+    {
+      "id": "G07",
+      "description": "insufficient with empty quote",
+      "accepted": true,
+      "label": "insufficient",
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": "AI 初步判断：证据不足；未找到可引用证据。 相关性仍需人工核对。"
+    },
+    {
+      "id": "G08",
+      "description": "unsupported reason with exact quote",
+      "accepted": true,
+      "label": "high",
+      "matches_current_behavior": true,
+      "product_gap": false,
+      "displayed_reason": "AI 初步判断：高度相关；引用已通过逐字校验。 相关性仍需人工核对。"
+    }
+  ]
+}
